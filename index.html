@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una rosa para ti</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="lluvia"></canvas>
+
+<div class="escena">
+  <div class="rayos"></div>
+  <div class="halo"></div>
+  <svg class="tallo" viewBox="0 0 100 128">
+    <path class="linea" pathLength="100" d="M50 128 C46 108 55 90 50 60"/>
+    <path class="hoja izq" fill="#2c8a4a" d="M49.5 104 C40 88 25 90 17 96 C27 108 41 111 49.5 104Z"/>
+    <path class="hoja der" fill="#23743d" d="M51 93 C60 78 75 79 83 85 C73 97 60 100 51 93Z"/>
+    <path class="hoja" fill="none" stroke="#8fd19e" stroke-width=".4" d="M49 104Q34 98 20 96M52 93Q66 88 80 85"/>
+  </svg>
+  <canvas id="rosa"></canvas>
+</div>
+<h1>Para ti, con todo mi amor</h1>
+
+<script src="script.js"></script>
+</body>
+</html>

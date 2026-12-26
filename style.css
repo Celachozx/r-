@@ -1,0 +1,27 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 42%,#4a0b2c,#1c0520 45%,#07020f);cursor:pointer;color:#ffe3ea}
+#lluvia{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.escena{position:relative;width:min(94vw,62vh);aspect-ratio:100/128}
+.halo,.rayos{position:absolute;left:50%;top:39%;border-radius:50%;translate:-50% -50%;pointer-events:none}
+.halo{width:120%;aspect-ratio:1;background:radial-gradient(circle,#ff5c8a99,#ff2d6b33 35%,transparent 68%);
+  animation:latir 3.5s ease-in-out infinite}
+.rayos{width:190%;aspect-ratio:1;
+  background:repeating-conic-gradient(#ffd1dc22 0 4deg,transparent 4deg 18deg);
+  mask-image:radial-gradient(circle,#000 10%,transparent 65%);
+  -webkit-mask-image:radial-gradient(circle,#000 10%,transparent 65%);
+  animation:girar 40s linear infinite}
+.tallo,#rosa{position:absolute;left:0;top:0;width:100%}
+.tallo{height:100%;overflow:visible}
+#rosa{aspect-ratio:1;filter:drop-shadow(0 0 18px #ff3d74aa)}
+.linea{fill:none;stroke:#2f7d46;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;
+  animation:crecer 2s ease-out forwards}
+.hoja{transform-box:fill-box;scale:0;animation:brotar 1.2s 1.2s cubic-bezier(.3,1.5,.5,1) forwards}
+.izq{transform-origin:100% 50%}.der{transform-origin:0 50%}
+h1{font:400 clamp(2.2rem,9vw,3.6rem) 'Great Vibes',cursive;text-shadow:0 0 18px #ff5c8a;
+  opacity:0;animation:ver 2s 3.5s forwards;position:relative;z-index:2}
+@keyframes latir{50%{scale:1.12;opacity:.7}}
+@keyframes girar{to{rotate:360deg}}
+@keyframes crecer{to{stroke-dashoffset:0}}
+@keyframes brotar{to{scale:1}}
+@keyframes ver{to{opacity:1}}
